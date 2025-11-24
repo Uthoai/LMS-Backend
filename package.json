@@ -1,0 +1,16 @@
+{
+  "name": "lms_backend",
+  "version": "1.0.0",
+  "description": "learing mangement system ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "LMS",
+    "Learing",
+    "Mangement"
+  ],
+  "author": "Uthoai Marma",
+  "license": "ISC"
+}
